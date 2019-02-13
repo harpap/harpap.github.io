@@ -1,1 +1,0 @@
-<?php /* Template Name: add-polls-date */ ?>
