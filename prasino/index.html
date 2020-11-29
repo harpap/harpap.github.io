@@ -7,11 +7,6 @@
 <body onload="top.document.title='Νίκος Παπαδόπουλος'"></body>
 <html>
 	<head>
-    <form>
-      <input type="button" value="New Title" onclick="top.document.title='New Title (was set programmatically)'">
-      <input type="button" value="JavaScript: window title" onclick="top.document.title='JavaScript: window title'">
-      <input type="button" value="JavaScript FAQ" onclick="top.document.title='JavaScript FAQ'">
-    </form>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 		<link rel="stylesheet" href="assets/css/main.css" />
@@ -30,7 +25,11 @@
 
 		<!-- Main -->
 			<div id="main">
-
+        <form>
+          <input type="button" value="New Title" onclick="top.document.title='New Title (was set programmatically)'">
+          <input type="button" value="JavaScript: window title" onclick="top.document.title='JavaScript: window title'">
+          <input type="button" value="JavaScript FAQ" onclick="top.document.title='JavaScript FAQ'">
+        </form>
 				<!-- One -->
 					<section id="one">
 						<header class="major">
