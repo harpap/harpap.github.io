@@ -85,6 +85,11 @@ img.profile {
   height: 140px;
 }
 
+.cLogo {
+  width: 17px;
+  height: 17px;
+}
+
 article > section > ul {
   padding-left: 0;
 }
